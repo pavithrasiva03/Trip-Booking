@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday</title>
+    <style>
+        .container{
+            display: flex;
+           gap: 30px;
+         overflow: auto;
+         
+          
+        }
+     ::-webkit-scrollbar{
+    display: none;
+}
+.container>div:hover{
+     transform: scale(1.03);
+}
+
+        .container>div{
+            height: 300px;
+            border-radius: 10px;
+         box-shadow: 2px 3px 9px black;
+      
+
+        }
+       
+        .container>div>img{
+            width: 200px;
+            height: 200px;
+            border-radius: 500px;
+            
+
+        }
+        .container>div>figcaption{
+           font-weight: bold;
+           text-align: center;
+        }
+        .container>div>p{
+            color: rgb(165, 154, 127);
+            text-align: center;
+        }
+        .themes{
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+            overflow: auto;
+            
+        }
+        .themes>div:hover{
+            transform: scale(1.02);
+        }
+        .themes>div{
+          height: 300px;
+          width: 200px;
+          border-radius: 5px;
+            background-color: rgb(221, 219, 236);
+             box-shadow: 2px 3px 9px black;
+            
+        }
+        .themes>div>img{
+             height: 100px;
+             width: 200px;
+            border-radius: 10px;
+        
+        }
+        .themes>div>figcaption{
+            text-align: center;
+            font-weight: bold;
+        }
+        .themes>#honeymoon>figcaption>.sub{
+            display: grid;
+            grid-template-columns: 80px 80px;
+            margin-left: 15px;
+            column-gap: 10px;
+        
+        }
+        .themes>#honeymoon>figcaption>.sub>h6{
+            border: 1.5px rgb(154, 134, 134) solid;
+             border-radius: 5px;
+             padding: 5px;
+             
+        }
+        .themes>#seniorgroup>figcaption>.sub{
+            display: grid;
+            
+            grid-template-columns: 80px 80px;
+            margin-left: 15px;
+            column-gap: 10px;
+        
+        }
+        .themes>#seniorgroup>figcaption>.sub>h6{
+            border: 1.5px rgb(154, 134, 134) solid;
+             border-radius: 5px;
+             padding: 5px;
+        }
+        .themes>#collegetour>figcaption>.sub{
+            display: grid;
+            grid-template-columns: 80px 80px;
+            margin-left: 15px;
+            column-gap: 10px;
+        
+        }
+        .themes>#collegetour>figcaption>.sub>h6{
+            border: 1.5px rgb(154, 134, 134) solid;
+             border-radius: 5px;
+             padding: 5px;
+        }
+        .themes>#luxe>figcaption>.sub{
+            display: grid;
+            grid-template-columns: 80px 80px;
+            margin-left: 15px;
+            column-gap: 10px;
+        
+        }
+        .themes>#luxe>figcaption>.sub>h6{
+            border: 1.5px rgb(154, 134, 134) solid;
+             border-radius: 5px;
+             padding: 5px;
+        }
+        .themes>#family>figcaption>.sub{
+            display: grid;
+            grid-template-columns: 80px 80px;
+            margin-left: 15px;
+            column-gap: 10px;
+        
+        }
+        .themes>#family>figcaption>.sub>h6{
+            border: 1.5px rgb(154, 134, 134) solid;
+             border-radius: 5px;
+             padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Sale is LIVE!!! Use Code:TYURSALE</h2>
+    <p>Grab the best deals at lowest price</p>
+    <div class="container">
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrGVTcvJETdXmPX2IeYk9gOkYkbO8F0kOUPQ&s" alt="">
+           <figcaption>Kerala</figcaption>
+           <p>starting at</p>
+           <figcaption>₹20,000</figcaption>
+    </div>
+    <div>
+         <img src="https://media1.thrillophilia.com/filestore/x4hn9m7uhrm35dumwpzn5optp9zb_Maldives-Vertical-6.jpg?w=400&dpr=2"  alt="">
+         <figcaption>Maldives</figcaption>
+         <p>starting at</p>
+         <figcaption>₹21,300</figcaption>
+        </div>
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2SKPXf78ykpg4QXs-apYMzQEDkYBxvcagOw&s" alt="">
+           <figcaption>Europe</figcaption>
+           <p>starting at</p>
+           <figcaption>₹22,000</figcaption>
+        </div>
+        
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEoqNDgdLiRMAeBUdbsF_iyNIpWhK-u6uGGQ&s" alt="">
+        <figcaption>Thailand</figcaption>
+    <p>starting at</p>
+<figcaption>₹43,000</figcaption></div>
+
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxyhT_5NynghNrd8s9eRu5s09cJrwv8NcegA&s" alt="">
+        <figcaption>Dubai</figcaption>
+    <p>starting at</p>
+<figcaption>₹21,400</figcaption></div>
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqMx6_BCMeXi8D8MmTSe-F6-8LQ8RFxhANeA&s" alt="" >
+        <figcaption>Bali</figcaption>
+        <p>starting at</p>
+        <figcaption>₹24,700</figcaption>
+        </div>
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtzHnVoEauPOTnhh00N1TJC-eljB6hABtXvg&s" alt="">
+        <figcaption>Kashmir</figcaption>
+    <p>starting at</p>
+<figcaption>12,400</figcaption></div>
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVD0_MZk2yC1E-Cxnhu1sCgCRwPEYTkUYe_w&s" alt="">
+        <figcaption>Singapore</figcaption>
+    <p>starting at</p>
+<figcaption>₹15,000</figcaption></div>
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJaqQiZIWe0GW3snZP48XVcqlv4490yugbg&s" alt="">
+        <figcaption>Goa</figcaption>
+    <p>starting at</p>
+<figcaption>12,800</figcaption></div>
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo8e-Vl5MsT1_hBhlljbjykTm6F3sxF1XOQA&s" alt="">
+        <figcaption>Vietnam</figcaption>
+    <p>starting at</p>
+<figcaption>₹31,900</figcaption></div>
+    </div>
+    <br><br>
+    <div class="list" style="background: linear-gradient(to right,rgb(170, 2, 97),rgb(172, 148, 244)); display: flex; justify-content:space-between; color: white; border-radius: 5px;" >
+        <ul style="display: grid; grid-template-columns: 100px 300px; column-gap: 30px;">
+            <li>Redeem Wallet</li>
+            <li>Get Special Deals</li>
+            <li>Book Faster</li>
+            <li>Continue in any device</li>
+        </ul>
+        <button id="btn" style="height: 50px; margin-top: 10px; font-weight: bold; background-color: rgb(193, 83, 233); border: 2px white solid; color: white; border-radius: 5px; margin-right: 20px; cursor: pointer;">LOGIN NOW</button>
+    </div>
+    <h2>HOLIDAYS BY THEME</h2>
+    <p>Pick from our specially curated packages</p>
+    <div class="themes">
+        <div id="honeymoon"><img src="https://www.tourmyindia.com/blog//wp-content/uploads/2019/11/Honeymoon-Destination-in-Koh-Samui-Thailand.jpg" alt="" >
+        <figcaption>
+            <p>Honeymoon</p>
+            <div class="sub">
+                <h6>Trip finder</h6>
+                <h6>Buket List</h6>
+                <h6>Trending</h6>
+                <h6>Top Choices</h6>
+            </div>
+        </figcaption></div>
+        <div id="seniorgroup"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf3-s5AiUVIs-M2I1kmjRqInZ27OyZFZa7uA&s" alt="">
+        <figcaption>
+            <p>Senior group tour</p>
+            <div class="sub">
+                <h6>Europe</h6>
+                <h6>Egypt</h6>
+                <h6>Dubai</h6>
+                <h6>Maldives</h6>
+            </div>
+        </figcaption></div>
+        <div id="collegetour"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrlB1VOfQG3tlvPEAuB-G_qIOSMyRg7K7aKg&s" alt="">
+        <figcaption><p>College tour</p>
+        <div class="sub">
+                <h6>Europe</h6>
+                <h6>Australia</h6>
+                <h6>Sri Lanka</h6>
+                <h6>Kerala</h6>
+            </div></figcaption></div>
+        <div id="luxe"><img src="https://www.jet2holidays.com/-/media/jet2holidays/images/components/info%20cards/beach/luxe%20collection/ayt.png?h=250&w=450&la=en&hash=084879EAF8CA625A5A0C1F3DB2FACB0A" alt="">
+        <figcaption><p>Luxe Holidays</p>
+            <div class="sub">
+                <h6>Cultural</h6>
+                <h6>Hill</h6>
+                <h6>Island</h6>
+                <h6>Beach</h6>
+            </div>
+        </figcaption></div>
+        <div id="family"><img src="https://media1.thrillophilia.com/filestore/jezkw1hz3yrpmiqlbobdguc5f54m_shutterstock_1938178192.jpg?w=400&dpr=2" alt="">
+        <figcaption><p>Family and /kids Special</p>
+            <div class="sub">
+                <h6>Domestic</h6>
+                <h6>International</h6>
+        
+            </div>
+        </figcaption></div>
+
+    </div>
+    <script>
+        let btn=document.getElementById("btn")
+        btn.addEventListener("click",()=>{
+            open("./login.html")
+        })
+    </script>
+</body>
+</html>

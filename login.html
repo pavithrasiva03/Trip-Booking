@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+<style>
+   body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+   }
+    
+    .right{
+        flex-direction: column;
+        gap: 20px;
+        background-color: blue;
+        flex-basis: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        position: absolute;
+        top: 25%;
+        width: 400px;
+    }
+
+.right>h1{
+    text-transform: capitalize;
+    color: white;
+   
+}
+.right>.form{
+    margin: 20px;
+    padding: 30px;
+    background-color: white;
+    height: 400px;
+    width: 350px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+input[type="text"]{
+    padding-right: 120px;
+    padding-bottom: 10px ;
+    padding-top: 10px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+input[type="email"]{
+    padding-right: 120px;
+    padding-bottom: 10px ;
+    padding-top: 10px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+input[type="password"]{
+    padding-right: 120px;
+    padding-bottom: 10px ;
+    padding-top: 10px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+.form>button{
+    padding: 10px 110px;
+    margin: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+form>label{
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+
+}
+form>input{
+    margin-bottom: 10px;
+}
+form>button{
+   background-color: chartreuse;
+   border: none;
+   border-radius: 10px;
+   color: white;
+   font-weight: bold;
+   font-size: 20px;
+   padding: 10px 120px;
+   margin-top: 10px;
+}
+form>footer{
+display: flex;
+justify-content: space-between;
+color: white;
+text-shadow: 2px 3px 3px black;
+font-weight: bold;
+text-transform: capitalize;
+}
+footer>a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 3px 3px black;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+</style>
+<body>
+    
+        
+        <div class="right">
+            <h1>login page</h1>
+            <form action="">
+               
+
+                <label for="">enter email</label><br>
+                <input type="email" placeholder="enter the email" id="lemail"><br>
+
+                <label for="pass">enter password</label><br>
+                <input type="password" id="lpass" name="upassword" placeholder="enter your password"><br>
+
+                <button type="submit" id="lbtn">login</button>
+               
+                <footer>
+                    <p>Don't have an account?</p>
+                    <a href="./sigup.html" target="_self">sign up</a>
+                </footer>
+            </form>
+        </div>
+    
+    <script>
+        let form=document.querySelector("form")
+form.addEventListener("submit",(e)=>{
+    e.preventDefault()
+    let lemail=document.getElementById("lemail").value 
+    let lpass=document.getElementById("lpass").value
+    console.log({lemail,lpass})
+    //to take the data fom the local storage
+    let sname=localStorage.getItem("name")
+    let spass=localStorage.getItem('pass')
+    let semail=localStorage.getItem("email")
+    console.log(sname,spass,semail)
+if(semail == lemail && spass==lpass)
+{
+open("./index.html")
+
+}
+else{
+    alert("wrong credentials")
+}
+    console.log("login done")
+})
+    </script>
+</body>
+</html>

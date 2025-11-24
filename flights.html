@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flight Booking</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: linear-gradient(120deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  width: 400px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label { font-weight: bold; }
+
+.box {
+  margin-top: 15px;
+}
+
+select, input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 7px;
+  border: 1px solid gray;
+  border-radius: 8px;
+}
+
+.swap-btn {
+  margin: 10px auto;
+  display: block;
+  background: #00c6ff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: linear-gradient(45deg, #0066ff, #00ccff);
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+  <h2>Book Your Flight 🛫</h2>
+
+  <label>From</label>
+  <select id="from">
+    <option>Chennai</option>
+    <option>Mumbai</option>
+    <option>Delhi</option>
+    <option>Bangalore</option>
+    <option>Hyderabad</option>
+  </select>
+
+  <button class="swap-btn" onclick="swap()">⇆ Swap</button>
+
+  <label>To</label>
+  <select id="to">
+    <option>Delhi</option>
+    <option>Chennai</option>
+    <option>Mumbai</option>
+    <option>Bangalore</option>
+    <option>Hyderabad</option>
+  </select>
+
+  <div class="box">
+    <label>Departure Date</label>
+    <input type="date" id="date">
+  </div>
+
+  <div class="box">
+    <label>Passengers</label>
+    <input type="number" id="passenger" min="1" value="1">
+  </div>
+
+  <button onclick="search()">Search Flights ✈️</button>
+
+  <p id="result"></p>
+
+</div>
+<button id="btn" style="width: 400px; background: rgb(244, 69, 6); color: black; font-weight: bold;">BOOK NOW</button>
+<p id="btnres" style="color: green; font-size: 20px; font-weight: bold;"></p>
+<script>
+function swap() {
+  let a = document.getElementById("from");
+  let b = document.getElementById("to");
+
+  let temp = a.value;
+  a.value = b.value;
+  b.value = temp;
+}
+
+function search() {
+  let from = document.getElementById("from").value;
+  let to = document.getElementById("to").value;
+  let date = document.getElementById("date").value;
+  let p = document.getElementById("passenger").value;
+
+  if (!date) {
+    document.getElementById("result").innerHTML =
+      "Please select a date!";
+    return;
+  }
+
+  document.getElementById("result").innerHTML =
+    `Flight Search: ${from} → ${to}<br>
+     Passengers: ${p}<br>
+     Date: ${date}<br>
+     time:5:00pm`;
+     
+
+}
+let btn=document.querySelector("#btn")
+btn.addEventListener("click",()=>{
+    let btnres=document.getElementById("btnres")
+    btnres.innerHTML="Your flight ticket is booked successfully!!!"
+})
+</script>
+
+</body>
+</html>

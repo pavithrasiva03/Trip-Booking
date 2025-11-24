@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVEL ENQUI</title>
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+        }
+        body{
+            background-image: url("https://img.freepik.com/premium-photo/carpatian-summer-landscape_130291-1499.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+        }
+       .heading>h1{
+        color: aqua;
+        text-align: center;
+        background: linear-gradient(to right,rgb(12, 244, 244),rgb(4, 11, 103));
+       }
+       .titles{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+       }
+       .titles>figure>figcaption{
+        text-align: center;
+        font-weight: bold;
+        font-size: 15px;
+        background-color: black;
+        color: white;
+        border-radius: 10px;
+       }
+       .hamburger{
+        width: 45px;
+        cursor: pointer;
+       }
+       .hamburger div{
+        height: 4px;
+        background: black;
+        margin: 6px;
+        border-radius: 3px;
+       
+       
+       
+       }
+       .image{
+        display: flex;
+        overflow: auto;
+        gap: 30px;
+       }
+        ::-webkit-scrollbar{
+    display: none;
+        }
+       footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 130px;
+        background-color: black;
+        position: absolute;
+        width: 100%;
+        top: 83%;
+       }
+       
+     
+ .menus {
+  width: 150px;
+  background: #eee;
+  padding: 10px;
+  border-radius: 5px;
+  position: absolute;
+  z-index: 999;
+}
+
+.hidden {
+  display: none;
+
+}
+#dropdown>section>div{
+    border: 2px rgb(211, 216, 217) solid;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+      
+    </style>
+</head>
+<body>
+    <div class="heading">
+        <h1>WELCOME TO TRAVEL ENQUI</h1>
+    </div>
+       
+    <div class="hamburger" onclick="togglemenu()" id="ham">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+    <div id="dropdown" class="menus hidden">
+  <div style="background-color: rgb(197, 187, 224); font-size: 13px;"><a href="./sigup.html"><p style="color: blue;">Login/Sign-Up now</p></a>
+    <p>Login for best deals & offers</p>
+  </div>
+  <section>
+  <div onclick="country()" >COUNTRY</div>
+  <div>CURRENCY</div>
+  <div>OFFERS</div>
+  </section>
+</div>
+
+  <!--<div class="changecountry hidden" id="coun">
+    <label for=""><select name=" country" id=""></select></label>
+    <select name="" id="">
+        <option value="">India</option>
+        <option value="">Saudi Arabia</option>
+        <option value="">United Arab Emirates</option>
+    </select>
+  </div> -->
+    
+    <div class="titles">
+       <a href="./flights.html"> <figure><img src="https://img.freepik.com/premium-vector/hand-drawn-airplane-doodle-line-illustration-airplane-doodle-icon-vector_900711-303.jpg" alt="flight" height="80" width="80">
+       </a> <figcaption>Flights</figcaption></figure>
+      <a href="./hotel.html">  <figure><img src="https://static.vecteezy.com/system/resources/previews/047/791/566/non_2x/hotel-or-hostel-doodle-icon-hand-drawn-sketch-illustration-vector.jpg" alt="hotel" height="80" width="80">
+      </a>  <figcaption>Hotels</figcaption></figure>
+        <a href="./train.html"><figure><img src="https://img.freepik.com/premium-vector/continuous-line-vector-illustration-railway-track-one-line-train_1235664-658.jpg" alt="train" height="80" width="80"></a>
+        <figcaption>Trains</figcaption></figure>
+        <a href="./holidaytheme.html"><figure><img src="https://png.pngtree.com/png-vector/20190725/ourmid/pngtree-vector-beach-umbrella-and-chair-icon-png-image_1576650.jpg" alt="holiday package" height="80" width="150">
+         </a>
+        <figcaption>Holiday Packages</figcaption></figure>
+    </div>
+    <br><br>
+    <h1>OFFERS!!!</h1>
+    <div class="image" >
+        <img src="https://img.freepik.com/free-vector/travel-agency-business-sale-banner-template_23-2149661903.jpg?semt=ais_hybrid&w=740&q=80" alt="" height="250px" >
+        <img src="https://img.freepik.com/premium-vector/travel-sale-advertising-banner-with-airplane-blue-background-design-trip-off-shopping-discount-social-media-promo-content-ad-off-poster-flyer-book-now-card-template-vector-illustration_87771-12668.jpg" alt="" height="250px">
+        <img src="https://img.freepik.com/free-vector/hand-drawn-travel-agency-sale-banner_23-2149591407.jpg" alt="" height="250px">
+        <img src="https://img.pikbest.com/origin/09/07/42/7pIkbEsTKpIkbEsTsTS.jpg!w700wp" alt="" height="250px">
+    </div>
+    <br><br>
+
+<footer><div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSsYBGqDt5p_i7CkP89l2JVAA8rhb5I7I2yA&s" alt="" height="40" width="250">
+    <div><br>
+        <img src="https://www.freepnglogos.com/uploads/app-store-logo-png/google-play-and-apple-app-store-logos-22.png" alt="" height="50">
+    </div>
+    </div>
+    
+</footer>
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+</head>
+<style>
+   body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+   }
+    .right{
+        flex-direction: column;
+        gap: 20px;
+        background-color: blue;
+        width: 400px;  
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        position: absolute;
+        top: 25%;
+    }
+   
+.right>h1{
+    text-transform: capitalize;
+    color: white;
+   
+}
+.right>.form{
+    margin: 20px;
+    padding: 30px;
+    background-color: white;
+    height: 400px;
+    width: 350px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+input[type="text"]{
+    padding-right: 120px;
+    padding-bottom: 10px ;
+    padding-top: 10px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+input[type="email"]{
+    padding-right: 120px;
+    padding-bottom: 10px ;
+    padding-top: 10px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+input[type="password"]{
+    padding-right: 120px;
+    padding-bottom: 10px ;
+    padding-top: 10px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+.form>button{
+    padding: 10px 110px;
+    margin: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+form>label{
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+
+}
+form>input{
+    margin-bottom: 10px;
+}
+form>button{
+   background-color: chartreuse;
+   border: none;
+   border-radius: 10px;
+   color: white;
+   font-weight: bold;
+   font-size: 20px;
+   padding: 10px 110px;
+   margin-top: 10px;
+}
+form>footer{
+display: flex;
+justify-content: space-between;
+color: white;
+text-shadow: 2px 3px 3px black;
+font-weight: bold;
+text-transform: capitalize;
+}
+footer>a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 3px 3px black;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+</style>
+<body>
+    <h1 style="font-size: 25px;">WELCOME TO TRAVEL ENQUI!!!!</h1>
+    <div class="right">
+            <h1>signup page</h1>
+            <form action="">
+                <label for="">enter name</label><br>
+                <input type="text" placeholder="enter the name" id="name"><br>
+
+                <label for="">enter email</label><br>
+                <input type="email" placeholder="enter the email" id="email"><br>
+
+                <label for="pass">enter password</label><br>
+                <input type="password" id="pass" name="upassword" placeholder="enter your password"><br>
+
+                <button type="submit" id="btn">sign up</button>
+               
+                <footer>
+                    <p>already have an account?</p>
+                    <a href="./login.html" target="_self">login</a>
+                </footer>
+            </form>
+        </div>
+    <script>
+        let form=document.querySelector("form")
+console.log(form)
+form.addEventListener("submit",(e)=>{
+    e.preventDefault()
+    let name=document.getElementById("name").value
+    let semail=document.getElementById("email").value
+    let pass=document.getElementById("pass").value
+    
+    //!here the key=id and value is that stored refference
+    localStorage.setItem("name",name)
+    localStorage.setItem("email",semail)
+    localStorage.setItem("pass",pass)
+
+     console.log(name,semail,pass)
+
+     open("./index.html")
+})
+    </script>
+</body>
+</html>
